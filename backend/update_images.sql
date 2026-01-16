@@ -1,0 +1,10 @@
+UPDATE products SET image_url = 'https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/b7d9211c-26e7-431a-ac24-b0540fb3c00f/air-force-1-07-zapatillas-CQNQCK.png' WHERE name = 'Nike Air Force 1';
+UPDATE products SET image_url = 'https://assets.adidas.com/images/w_600,f_auto,q_auto/36b94a77ddea4f5c8a63aeff0110e35d_9366/Zapatilla_Samba_OG_Blanco_B75806_01_standard.jpg' WHERE name = 'Adidas Ultraboost 21';
+UPDATE products SET image_url = 'https://nb.scene7.com/is/image/NB/bb550wt1_nb_02_i' WHERE name = 'New Balance 990v5';
+UPDATE products SET image_url = 'https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/192326/01/sv01/fnd/PNA/fmt/png/RS-X-Sneaker' WHERE name = 'Puma RS-X Sneaker';
+UPDATE products SET image_url = 'https://assets.adidas.com/images/w_600,f_auto,q_auto/8f36f56160934b2daddbaca400d5eac7_9366/Tenis_Stan_Smith_Blanco_M20325_01_standard.jpg' WHERE name = 'Adidas Stan Smith';
+UPDATE products SET image_url = 'https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/365347/01/sv01/fnd/MEX/fmt/png/Puma-Suede-Classic-XXI' WHERE name = 'Puma Suede Classic';
+UPDATE products SET image_url = 'https://static.nike.com/a/images/t_default/w_600,c_limit/w_600,c_limit,f_auto,q_auto,dpr_2/d2d5e19a-f1f4-41c5-8af8-77e960e97e19/image.jpg' WHERE name = 'Nike Air Max 90';
+UPDATE products SET image_url = 'https://assets.adidas.com/images/w_600,f_auto,q_auto/5f93326faaec4b5ca73cacf10106e3a5_9366/Tenis_NMD_R1_Blanco_GZ2242_01_standard.jpg' WHERE name = 'Adidas NMD R1';
+UPDATE products SET image_url = 'https://nb.scene7.com/is/image/NB/ml574evb_nb_02_i' WHERE name = 'New Balance 574';
+UPDATE products SET image_url = 'https://static.nike.com/a/images/t_default/w_600,c_limit,f_auto,q_auto,dpr_2/7cc2e3b8-8e5e-4d84-915f-09eca2e0f4bf/image.jpg' WHERE name = 'Nike React Infinity Run';

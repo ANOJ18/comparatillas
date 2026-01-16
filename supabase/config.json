@@ -1,0 +1,13 @@
+{
+  "project_id": "comparatillas-dev",
+  "functions": [
+    {
+      "slug": "apify-search",
+      "importMapPath": "./import_map.json"
+    }
+  ],
+  "env": {
+    "APIFY_TOKEN": "YOUR_APIFY_TOKEN_HERE",
+    "APIFY_ACTOR_ID": "YOUR_APIFY_ACTOR_ID_HERE"
+  }
+}
